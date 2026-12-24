@@ -226,6 +226,7 @@ footer li span { color: var(--fg); }
 .dspec dt{font-size:12px;color:var(--muted);letter-spacing:.06em}
 .dspec dd{margin:0;font-family:var(--data);font-size:22px;font-weight:700;line-height:1.2}
 .dspec dd small{font-size:13px;font-weight:500;color:var(--muted)}
+.dspec .dur{font-size:12px;color:var(--muted);margin-top:2px}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
 .seatrow{display:grid;grid-template-columns:repeat(3,1fr) 22px repeat(3,1fr);gap:6px;margin:6px 0 10px}
 .seat{border-radius:10px 10px 6px 6px;border:1.5px solid var(--line);padding:8px 2px 6px;text-align:center;display:flex;flex-direction:column;gap:2px;min-width:0}
@@ -321,11 +322,9 @@ footer li span { color: var(--fg); }
     <h2>國際線細節 · 新航 SQ877 / SQ297（全家）</h2>
     <p class="lede2">6/25（五）台北 → Singapore → Christchurch，全家 4 人。資料取自易遊網的電子機票行程單（2026/10/19 開票）。</p>
     <dl class="dspec">
-      <div><dt>第 1 段</dt><dd>SQ877 <small>B787</small></dd></div>
-      <div><dt>TPE T2 → SIN</dt><dd>14:25 → 19:00 <small>飛行 4 小時 35 分鐘</small></dd></div>
-      <div><dt>第 2 段</dt><dd>SQ297 <small>B777</small></dd></div>
-      <div><dt>SIN T3 → CHC</dt><dd>19:50 → 09:30<small>⁺¹</small> <small>飛行 9 小時 40 分鐘</small></dd></div>
-      <div><dt>總時長</dt><dd>約 15 小時 <small>含 Singapore 轉機 50 分鐘</small></dd></div>
+      <div><dt>第 1 段 · SQ877 B787</dt><dd>14:25 → 19:00</dd><small class="dur">TPE T2 → SIN · 飛行 4 小時 35 分鐘</small></div>
+      <div><dt>第 2 段 · SQ297 B777</dt><dd>19:50 → 09:30<small>⁺¹</small></dd><small class="dur">SIN T3 → CHC · 飛行 9 小時 40 分鐘</small></div>
+      <div><dt>總時長</dt><dd>約 15 小時</dd><small class="dur">含 Singapore 轉機 50 分鐘</small></div>
       <div><dt>艙等</dt><dd>經濟艙 <small>(N)</small></dd></div>
       <div><dt>托運</dt><dd>25 kg <small>/ 人</small></dd></div>
     </dl>
